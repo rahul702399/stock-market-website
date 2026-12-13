@@ -257,11 +257,11 @@ textarea { resize: vertical; min-height: 110px; }
   .footer-links { margin-left: 0; }
   .footer-bottom { align-items: flex-start; flex-direction: column; gap: 8px; }
 
-  /* FIX: MOVE TELEGRAM ABOVE NETLIFY BADGE ON MOBILE */
+  /* TELEGRAM BUTTON: CLOSER TO NETLIFY BADGE */
   .floating-telegram {
     position: fixed !important;
     right: 17px !important;
-    bottom: 165px !important;
+    bottom: 105px !important;
     z-index: 2147483647 !important;
     min-width: 145px;
     height: 49px;
