@@ -159,10 +159,59 @@ textarea { resize: vertical; min-height: 110px; }
 .footer-links a:hover { color: var(--green); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 30px; margin-top: 34px; border-top: 1px solid var(--line); color: #61756a; font-family: 'DM Mono', monospace; font-size: 9px; line-height: 1.6; }
 
-.floating-telegram { position: fixed; right: 28px; bottom: 28px; z-index: 20; display: inline-flex; align-items: center; gap: 9px; min-width: 158px; height: 52px; padding: 0 18px; border: 2px solid rgba(255,255,255,.7); border-radius: 999px; color: white; background: var(--blue); box-shadow: 0 9px 28px rgba(34,158,217,.35), 0 0 0 8px rgba(34,158,217,.1); animation: float 3.7s ease-in-out infinite; transition: transform .25s ease, background .25s ease; }
-.floating-telegram::before { content: ''; position: absolute; inset: -9px; border: 1px solid rgba(34,158,217,.35); border-radius: 999px; animation: pulse-ring 2.8s ease-out infinite; }
-.floating-telegram:hover { background: #38aae1; transform: translateY(-3px); }
-.floating-label { position: relative; z-index: 1; font-size: 11px; font-weight: 800; letter-spacing: .01em; }
+
+.floating-telegram {
+  position: fixed;
+  right: 28px;
+  bottom: 110px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 158px;
+  height: 52px;
+  padding: 0 18px;
+  border: 2px solid rgba(255,255,255,.7);
+  border-radius: 999px;
+  color: white;
+  background: var(--blue);
+  box-shadow: 0 9px 28px rgba(34,158,217,.35),
+              0 0 0 8px rgba(34,158,217,.1);
+  animation: float 3.7s ease-in-out infinite;
+  transition: transform .25s ease, background .25s ease;
+}
+
+.floating-telegram::before {
+  content: '';
+  position: absolute;
+  inset: -9px;
+  border: 1px solid rgba(34,158,217,.35);
+  border-radius: 999px;
+  animation: pulse-ring 2.8s ease-out infinite;
+}
+
+.floating-telegram:hover {
+  background: #38aae1;
+  transform: translateY(-3px);
+}
+
+.floating-label {
+  position: relative;
+  z-index: 1;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .01em;
+}
+
+/* Mobile responsive positioning */
+@media (max-width: 768px) {
+  .floating-telegram {
+    right: 18px;
+    bottom: 110px;
+    z-index: 9999;
+  }
+}
+
 
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .75s ease, transform .75s cubic-bezier(.22,1,.36,1); }
 .reveal-visible { opacity: 1; transform: translateY(0); }
